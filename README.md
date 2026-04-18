@@ -33,21 +33,4 @@ Live demo: https://cmlre-marine.vercel.app
 - NCBI GenBank eDNA sequences
 - FAO Fisheries Statistics
 
-## Local Setup
 
-### Backend
-```bash
-cd backend
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env  # add your keys
-uvicorn main:app --reload
-```
-
-### Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
