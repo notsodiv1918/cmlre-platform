@@ -1,0 +1,58 @@
+CMLRE PLATFORM — DATA DOWNLOAD CHECKLIST
+==========================================
+
+Save downloaded files exactly as described below.
+Do NOT rename files before running the ingestion scripts.
+
+──────────────────────────────────────────────────────
+ STEP 1 — Species data (do this first, takes 2 mins)
+──────────────────────────────────────────────────────
+[ ] CMLRE Voucher Specimens
+    URL    : https://obis.org/dataset/31d93350-097e-456c-8e12-8af658c1107b
+    Action : Scroll to bottom → Download → CSV
+    Save to: data/raw/species/
+
+[ ] OBIS Indian Ocean occurrences (paste in browser)
+    URL    : https://api.obis.org/v3/occurrence?geometry=POLYGON((60 0,100 0,100 30,60 30,60 0))&size=1000
+    Action : Save page as → obis_indian_ocean.json
+    Save to: data/raw/species/
+
+──────────────────────────────────────────────────────
+ STEP 2 — Oceanography data
+──────────────────────────────────────────────────────
+[ ] World Ocean Atlas 2023 — Temperature
+    URL    : https://www.ncei.noaa.gov/access/world-ocean-atlas-2023/
+    Action : Select Temperature → Annual → 1deg grid → Download CSV
+             (filter lat 0 to 30, lon 60 to 100 to keep file small)
+    Save to: data/raw/oceanography/
+
+[ ] INCOIS SST / Chlorophyll
+    URL    : https://las.incois.gov.in
+    Action : Select product → Indian Ocean region → Download
+    Save to: data/raw/oceanography/
+
+──────────────────────────────────────────────────────
+ STEP 3 — eDNA sequences
+──────────────────────────────────────────────────────
+[ ] NCBI GenBank sequences
+    URL    : https://www.ncbi.nlm.nih.gov/nuccore/
+    Action : Search: "Indian Ocean fish COI" → Send to → File → FASTA
+    Save to: data/raw/edna/
+
+──────────────────────────────────────────────────────
+ STEP 4 — Ghost data PDFs (for digitization demo)
+──────────────────────────────────────────────────────
+[ ] CMLRE Annual Report (any year)
+    URL    : https://cmlre.res.in
+    Action : Find Reports / Publications section → download any PDF
+    Save to: data/raw/reports/
+
+──────────────────────────────────────────────────────
+ NOTES
+──────────────────────────────────────────────────────
+- WOA23 files can be large. Only download the Indian Ocean
+  subset (lat 0-30N, lon 60-100E) not the global file.
+- Copernicus Marine (data.marine.copernicus.eu) needs a
+  free account — register now so it's ready on Day 2.
+- The OBIS API can be called live from the backend —
+  you don't need to download everything upfront.

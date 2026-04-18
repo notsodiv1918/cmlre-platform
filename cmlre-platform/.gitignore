@@ -1,0 +1,98 @@
+# ── Python / FastAPI ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Environment variables (NEVER commit these) ────────
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+*.env
+
+# ── Node / React ──────────────────────────────────────
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# ── Data files (too large for git) ───────────────────
+data/raw/oceanography/*.csv
+data/raw/oceanography/*.nc
+data/raw/oceanography/*.netcdf
+data/raw/species/*.csv
+data/raw/edna/*.fasta
+data/raw/edna/*.fastq
+data/raw/edna/*.fa
+data/raw/edna/*.fq
+data/raw/reports/*.pdf
+data/processed/
+
+# Keep the folder structure in git
+!data/raw/oceanography/.gitkeep
+!data/raw/species/.gitkeep
+!data/raw/edna/.gitkeep
+!data/raw/reports/.gitkeep
+!data/processed/.gitkeep
+
+# ── Database ──────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── OS files ──────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ──────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ──────────────────────────────────────────────
+logs/
+*.log
+
+# ── Test / Coverage ───────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# ── Misc ──────────────────────────────────────────────
+*.bak
+*.tmp
